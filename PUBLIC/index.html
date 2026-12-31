@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/user.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <form action="/user/sendMessage" method="post">
+            <h1>USER INFORMATION FORM</h1>
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            <label for="position">Position:</label>
+            <select name="position" required>
+                <option value="">--- Select Position ---</option>
+                <option value="Programming">IT Programmer</option>
+                <option value="Designer">Designer</option>
+                <option value="Networker">Networker</option>
+                <option value="Seller">Seller</option>
+            </select>
+            <label for="description">Description:</label>
+            <textarea id="description" name="description" placeholder="Enter a description" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</body>
+</html>
