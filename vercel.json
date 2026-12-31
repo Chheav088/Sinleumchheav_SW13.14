@@ -4,12 +4,23 @@
     {
       "src": "index.js",
       "use": "@vercel/node"
+    },
+    {
+      "src": "user.js",
+      "use": "@vercel/node",
+      "config": {
+        "includeFiles": "PUBLIC/**"
+      }
     }
   ],
   "routes": [
     {
-      "src": "/(.*)",
+      "src": "^/students/?$",
       "dest": "index.js"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "user.js"
     }
   ]
 }
